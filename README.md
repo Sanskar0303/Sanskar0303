@@ -49,7 +49,6 @@
 ### 📈 Data Visualization & BI
 
 * **Power BI**
-* **Tableau**
 * **Microsoft Excel**
 
   * Pivot Tables
